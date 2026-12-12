@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever you upload a new build, so phones pick it up.
-const VERSION = 'blindspot-v1';
+const VERSION = 'blindspot-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
